@@ -1,2 +1,1 @@
 gradio
-python >= 3.10
